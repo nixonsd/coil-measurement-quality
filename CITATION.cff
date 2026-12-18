@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "Coil measurement quality model for magnetic ore sensor-based sorting"
+type: software
+authors:
+  - family-names: Kiselov
+    given-names: Bohdan
+    orcid: "https://orcid.org/0009-0007-9338-1031"
+    affiliation: "Kryvyi Rih National University"
+repository-code: "https://github.com/nixonsd/coil-measurement-quality"
+version: coil-quality-v1
+date-released: 2026-12-18
+keywords:
+  - sensor-based sorting
+  - magnetic ore
+  - coil sensor
+  - k-nearest neighbours
+  - nested cross-validation

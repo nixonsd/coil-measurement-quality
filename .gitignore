@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+~$*
+# predictions written by scripts/check_new_data.py next to its input file
+*_coil_quality.csv

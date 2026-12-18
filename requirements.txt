@@ -1,0 +1,9 @@
+# Python 3.12
+scikit-learn==1.9.0   # models/coil_quality.joblib is tied to this version
+xgboost==3.2.0        # notebook only (model comparison)
+optuna>=4.9.0         # notebook only
+numpy>=2.4.6
+pandas>=2.2.3
+joblib>=1.5.3
+openpyxl>=3.1.5       # reading .xlsx
+notebook>=7.3.2       # running the notebook
